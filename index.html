@@ -84,8 +84,10 @@ body.sub{padding-top:clamp(96px,10vw,118px)}
 
 <main id="contenido">
 <style>
-.hero{position:relative;color:#fff;padding:clamp(130px,14vw,180px) max(5vw,16px) 0;background:linear-gradient(90deg,rgba(0,18,48,.88) 0%,rgba(0,30,70,.62) 45%,rgba(0,30,70,.15) 100%),linear-gradient(0deg,rgba(0,18,48,.55),transparent 40%),url("foto-adoracion.jpg") center 30%/cover no-repeat;min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:flex-end}
+.hero{position:relative;color:#fff;padding:clamp(130px,14vw,180px) max(5vw,16px) 0;background:linear-gradient(90deg,var(--h1) 0%,var(--h2) 45%,var(--h3) 100%),linear-gradient(0deg,var(--h4),transparent 40%),url("foto-adoracion.jpg") center 30%/cover no-repeat;min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:flex-end}
 .hfade{height:clamp(70px,9vw,120px);margin:clamp(28px,4vw,56px) calc(-1 * max(5vw,16px)) 0;background:linear-gradient(180deg,transparent,var(--bg))}
+.hero{--h1:light-dark(rgba(0,74,173,.9),rgba(0,18,48,.88));--h2:light-dark(rgba(0,74,173,.62),rgba(0,30,70,.62));--h3:light-dark(rgba(42,116,214,.12),rgba(0,30,70,.15));--h4:light-dark(rgba(0,74,173,.5),rgba(0,18,48,.55));--m1:light-dark(rgba(0,74,173,.94),rgba(0,18,48,.92));--m2:light-dark(rgba(0,74,173,.8),rgba(0,18,48,.75));--m3:light-dark(rgba(42,116,214,.4),rgba(0,18,48,.35))}
+.hero .btn:not(.alt){background:light-dark(#fff,#004AAD);color:light-dark(#004AAD,#fff)}
 .hero .lede{color:#E6EEF8}.hero .kick{color:#94DCF4}.hero .btn.alt{color:#fff}
 .hero .time{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);backdrop-filter:blur(4px)}.hero .time small{color:#DDE7F3}
 .hero .live{background:rgba(255,255,255,.16);color:#fff}.hero .live i{background:#94DCF4}
@@ -100,7 +102,7 @@ body.sub{padding-top:clamp(96px,10vw,118px)}
 .live i{width:10px;height:10px;border-radius:50%;background:var(--blue)}.live.on{background:#D7262E;color:#fff}.live.on i{background:#fff;animation:pulse 1.4s infinite}
 @keyframes pulse{50%{opacity:.25}}
 @keyframes drift{to{transform:translateX(-60px)}}
-@media(max-width:760px){.hero{background:linear-gradient(0deg,rgba(0,18,48,.92) 0%,rgba(0,18,48,.75) 55%,rgba(0,18,48,.35) 100%),url("foto-adoracion.jpg") 62% center/cover no-repeat;min-height:0}}
+@media(max-width:760px){.hero{background:linear-gradient(0deg,var(--m1) 0%,var(--m2) 55%,var(--m3) 100%),url("foto-adoracion.jpg") 62% center/cover no-repeat;min-height:0}}
 </style>
 <section class="hero" id="inicio" data-view="inicio" aria-label="Inicio. Foto de la congregación adorando en un servicio">
  <div class="in">
