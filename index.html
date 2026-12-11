@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iglesia Cristiana Siloé</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Iglesia Cristiana Siloé en Bayamón, Puerto Rico. Servicios los miércoles a las 7:30 PM y los domingos a las 10:00 AM. Te esperamos.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Iglesia Cristiana Siloé · Bayamón, PR">
+<meta property="og:description" content="Servicios: miércoles 7:30 PM y domingos 10:00 AM. Te esperamos en Bayamón.">
+<meta property="og:image" content="compartir.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Church","name":"Iglesia Cristiana Siloé","address":{"@type":"PostalAddress","addressLocality":"Bayamón","addressRegion":"PR","postalCode":"00956","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":18.3602,"longitude":-66.1538},"sameAs":["https://www.instagram.com/familia.siloe/","https://www.facebook.com/profile.php?id=61590783121117"],"event":[{"@type":"Event","name":"Servicio de miércoles","eventSchedule":{"@type":"Schedule","byDay":"https://schema.org/Wednesday","startTime":"19:30","repeatFrequency":"P1W"}},{"@type":"Event","name":"Servicio dominical","eventSchedule":{"@type":"Schedule","byDay":"https://schema.org/Sunday","startTime":"10:00","repeatFrequency":"P1W"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Fondos: blanco (día) y azul oscuro #0B0F17 (noche); la foto reemplaza el azul clarito de la portada.
+   VOICE: cálido, acogedor, seguro; una iglesia de barrio que se ve cuidada.
+   IDEA: el estanque de Siloé (Juan 9:7): escalones que bajan al agua donde llega la luz.
+   PICTURE: foto real de la congregación adorando, de fondo en la portada.
+   COLOUR+TYPE: agua (azules Siloé), piedra y arena; Dancing Script (manuscrito) + Archivo Black (títulos) + Nunito (texto).
+   SELLO: tres olas en cinta, como las del logo, como marca en toda la página.
+   LAYOUT: bandas a todo lo ancho separadas por ondas; prédicas y visita primero. */
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0B0F17);--ink:light-dark(#0A0A0A,#F2F1EC);--mut:light-dark(#4A4A48,#B5B8BF);--card:light-dark(#F4F7FA,#141A26);--line:light-dark(#CBE5F2,#26304A);--blue:#004AAD;--blueT:light-dark(#004AAD,#7FB8FF);--sky:#94DCF4;--sand:light-dark(#F3ECDD,#121A2A);--skyBg:light-dark(#D2EEFA,#0F2235)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black",Nunito,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0 0 .5em}
+h2,.h1s{font-size:clamp(32px,5vw,48px);text-transform:uppercase}h3{font-size:20px}
+p{margin:0 0 1em}a{color:var(--blueT)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--blue);color:#fff;font:600 16px Nunito,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.hand{font-family:"Dancing Script",cursive;font-weight:700;text-transform:none;letter-spacing:0}
+.kick{display:flex;align-items:center;gap:10px;font:700 clamp(24px,3vw,30px)/1.1 "Dancing Script",cursive;color:var(--blueT);margin:0 0 4px}
+.kick::before{content:"";flex:none;width:52px;height:24px;background:url("olas.png") no-repeat center/contain}
+.lede{font-size:18px;color:var(--mut);max-width:62ch}.note{font-size:13px;color:var(--mut)}
+.wave{display:block;width:100%;height:48px}
+h2.h3s{font-size:20px;text-transform:none;margin:0 0 .5em}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:50;background:var(--blue);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}.skip:focus-visible{top:12px}
+h1:focus{outline:none}
+.olas{display:block;height:clamp(44px,6vw,80px);margin:0 max(5vw,16px);background:url("olas.png") no-repeat center/contain}
+.olas.sm{height:40px;max-width:420px;margin:28px 0 0}
+.lw{display:none}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lk{display:none}:root:not([data-theme=light]) .lw{display:block}}:root[data-theme=dark] .lk{display:none}:root[data-theme=dark] .lw{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;left:0;right:0;top:0;z-index:20;background:transparent;transition:background .25s}
+.top.solid{background:var(--bg);box-shadow:0 1px 0 transparent}
+.top:not(.solid) .lk{display:none!important}.top:not(.solid) .lw{display:block!important}
+.top:not(.solid) .soc a,.top:not(.solid) .menu{color:#fff}.top:not(.solid) .soc a:hover,.top:not(.solid) .menu:hover{background:rgba(255,255,255,.15)}
+.top .in{display:flex;align-items:center;gap:10px;padding:10px max(5vw,16px);max-width:none;position:relative}
+.top .brand img{height:64px;width:auto}@media(max-width:600px){.top .brand img{height:52px}}
+.soc{display:flex;gap:2px;margin-left:auto}.soc a{display:grid;place-items:center;width:44px;height:44px;color:var(--ink);border-radius:50%}.soc a:hover{background:var(--skyBg)}.soc svg{width:20px;height:20px}
+.menu{display:grid;place-items:center;order:3;background:none;border:0;color:var(--ink);width:48px;height:48px;border-radius:50%;cursor:pointer}.menu:hover{background:var(--skyBg)}
+.nav{display:none;position:absolute;right:max(5vw,16px);top:calc(100% + 4px);width:min(340px,calc(100vw - 32px));background:var(--bg);flex-direction:column;align-items:stretch;padding:10px;border-radius:20px;box-shadow:0 18px 40px rgba(0,20,60,.22)}
+.nav.open{display:flex}
+.nav a{color:var(--ink);text-decoration:none;font-size:17px;font-weight:600;padding:12px 14px;border-radius:12px}.nav a:hover,.nav a[aria-current=page]{background:var(--skyBg)}
+.nav a.btn{margin-top:8px;color:#fff;padding:0 18px}.nav a.btn:hover{background:var(--blue)}
+[hidden]{display:none!important}
+body.sub{padding-top:clamp(84px,9vw,96px)}
+</style>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+ <div class="in">
+  <a class="brand" href="#inicio" aria-label="Iglesia Cristiana Siloé, inicio"><img class="lk" src="logo-siloe.png" alt="Iglesia Cristiana Siloé"><img class="lw" src="logo-siloe-blanco.png" alt="Iglesia Cristiana Siloé"></a>
+  <button class="menu" id="menuBtn" aria-label="Menú" aria-expanded="false" aria-controls="nav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <nav class="nav" id="nav" aria-label="Secciones">
+   <a href="#inicio">Inicio</a><a href="#predicas">Prédicas</a><a href="#redes">Síguenos</a><a href="#nosotros">Quiénes somos</a><a href="#ministerios">Ministerios</a><a href="#eventos">Eventos</a><a href="#ofrendar">Ofrendar</a><a href="#oracion">Pide oración</a><a href="#contacto">Contacto</a>
+   <a class="btn" href="#visitanos">Planifica tu visita</a>
+  </nav>
+  <div class="soc" id="socTop"></div>
+ </div>
+</header>
+
+<main id="contenido">
+<style>
+.hero{position:relative;color:#fff;padding:clamp(110px,12vw,150px) max(5vw,16px) 0;background:linear-gradient(90deg,rgba(0,18,48,.88) 0%,rgba(0,30,70,.62) 45%,rgba(0,30,70,.15) 100%),linear-gradient(0deg,rgba(0,18,48,.55),transparent 40%),url("foto-adoracion.jpg") center 30%/cover no-repeat;min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:flex-end}
+.hfade{height:clamp(70px,9vw,120px);margin:clamp(28px,4vw,56px) calc(-1 * max(5vw,16px)) 0;background:linear-gradient(180deg,transparent,var(--bg))}
+.hero .lede{color:#E6EEF8}.hero .kick{color:#94DCF4}.hero .btn.alt{color:#fff}
+.hero .time{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);backdrop-filter:blur(4px)}.hero .time small{color:#DDE7F3}
+.hero .live{background:rgba(255,255,255,.16);color:#fff}.hero .live i{background:#94DCF4}
+.hero .in{width:100%;max-width:1240px;margin:0 auto}.hero .in>div{max-width:640px}
+.hero h1{font-size:clamp(36px,4.6vw,60px);text-transform:uppercase;overflow-wrap:anywhere}
+.hero h1 .hand{color:#94DCF4;font-size:1.45em;line-height:.8;display:inline-block;transform:rotate(-4deg)}
+.times{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.time{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 18px}
+.time b{display:block;font:400 26px "Archivo Black",sans-serif;white-space:nowrap}.time small{color:var(--mut);font-size:14px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.live{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:var(--skyBg);font-size:14px;font-weight:600;margin-bottom:18px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--blue)}.live.on{background:#D7262E;color:#fff}.live.on i{background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes drift{to{transform:translateX(-60px)}}
+@media(max-width:760px){.hero{background:linear-gradient(0deg,rgba(0,18,48,.92) 0%,rgba(0,18,48,.75) 55%,rgba(0,18,48,.35) 100%),url("foto-adoracion.jpg") 62% center/cover no-repeat;min-height:0}}
+</style>
+<section class="hero" id="inicio" data-view="inicio" aria-label="Inicio. Foto de la congregación adorando en un servicio">
+ <div class="in">
+  <div>
+   <div class="live" id="live"><i></i><span>Próximo servicio</span></div>
+   <p class="kick">Bienvenido a casa</p><h1>Un lugar para encontrarte con <span class="hand">Dios</span></h1>
+   <p class="lede">Somos la Iglesia Cristiana Siloé en Bayamón, Puerto Rico. Ven tal como estás: aquí hay un lugar para ti y tu familia.</p>
+   <div class="times">
+    <div class="time"><small>Miércoles</small><b>7:30 PM</b></div>
+    <div class="time"><small>Domingos</small><b>10:00 AM</b></div>
+   </div>
+   <div class="acts"><a class="btn" href="#predicas">Ver prédica más reciente</a><a class="btn alt" href="#visitanos">Cómo llegar</a></div>
+  </div>
+ </div>
+ <div class="hfade" aria-hidden="true"></div>
+</section>
+
+<style>
+#predicas{background:var(--bg)}
+.feat{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start;margin:8px 0 40px}
+.player{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;color:#fff;text-decoration:none;display:block}
+.thumb{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(16px,3vw,28px);background:linear-gradient(160deg,#004AAD,#001A3D 70%)}
+.thumb::after{content:"";position:absolute;right:6%;left:auto;width:45%;top:auto;bottom:8%;height:18%;background:url("olas.png") no-repeat center/contain;opacity:.55}
+.thumb b{position:relative;z-index:1;font:400 clamp(20px,3vw,34px)/1.05 "Archivo Black",sans-serif;text-transform:uppercase}
+.thumb small{position:relative;z-index:1;opacity:.85}
+.play{position:absolute;z-index:2;top:50%;left:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .2s}
+.player:hover .play{transform:scale(1.08)}
+.meta dt{font-size:13px;color:var(--mut)}.meta dd{margin:0 0 12px;font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.tools input,.tools select,form input,form select,form textarea{font:16px Nunito,sans-serif;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+.tools input{flex:1 1 240px;width:auto}.tools select{flex:0 1 220px;width:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .player{border-radius:0}.card .thumb b{font-size:19px}.card .play{width:46px;height:46px;margin:0;top:12px;left:auto;right:12px}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font:600 17px/1.3 Nunito,sans-serif;margin:0}.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;font-size:14px;color:var(--mut)}
+.share{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;min-height:44px;padding:0 14px;font:14px Nunito;cursor:pointer}
+.empty{padding:28px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:16px;grid-column:1/-1}
+@media(max-width:760px){.feat{grid-template-columns:1fr}}
+</style>
+<style>
+#conocerte{background:var(--bg)}
+#conocerte .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.vf{background:var(--card);border-radius:24px;padding:clamp(20px,3vw,32px)}
+.err{display:none;padding:14px 16px;border-radius:12px;background:#FDECEC;color:#8A1C1C;font-weight:600}.err.show{display:block}
+@media(max-width:860px){#conocerte .in{grid-template-columns:1fr}}
+</style>
+<section class="band" id="conocerte" data-view="inicio">
+ <div class="in">
+  <div>
+   <p class="kick">Queremos conocerte</p>
+   <h2>Déjanos tus datos</h2>
+   <p class="lede">Si es tu primera vez o quieres saber más de Siloé, compártenos tu información y alguien del equipo se comunicará contigo.</p>
+   <p class="note">Tus datos solo los ve el equipo administrativo de la iglesia.</p>
+  </div>
+  <form class="vf" id="visForm" novalidate>
+   <label>Nombre<input name="n" required autocomplete="name" maxlength="120"></label>
+   <div class="two"><label>Email<input name="e" type="email" required autocomplete="email" maxlength="160"></label><label>Teléfono<input name="t" type="tel" required autocomplete="tel" inputmode="tel" maxlength="40"></label></div>
+   <label>¿De dónde nos visitas?<input name="o" required placeholder="Pueblo o ciudad" maxlength="120"></label>
+   <button class="btn" type="submit" id="visBtn">Enviar mis datos</button>
+   <div class="ok" role="status" id="visOk"></div><div class="err" role="alert" id="visErr"></div>
+  </form>
+ </div>
+</section>
+
+<style>
+.loc{background:var(--bg);color:var(--ink);overflow:hidden}
+.loc .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.loc h2{font-size:clamp(30px,4.4vw,46px);margin:0 0 10px}.loc p{margin:0 0 4px;color:var(--mut)}
+.loc .acts{margin-top:22px}.loc .acts .btn{min-height:54px;font-size:17px}
+.prmap{display:block;position:relative;text-decoration:none;color:var(--ink);border-radius:24px;padding:clamp(14px,2vw,24px);background:var(--card);border:1px solid var(--line);transition:box-shadow .2s}
+.prmap:hover{box-shadow:0 10px 30px rgba(0,46,110,.12)}
+.prmap .tap{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;color:var(--blueT)}
+.mapw{position:relative;margin-top:104px}.mapw img{display:block;width:100%;height:auto}
+.pinm{position:absolute;width:0;height:0}
+.pinm .dot{position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:#002E6E;box-shadow:0 0 0 3px #fff}
+.pinm .ring{position:absolute;left:-16px;top:-16px;width:32px;height:32px;border-radius:50%;border:3px solid #004AAD}
+.pinm svg{position:absolute;left:-22px;top:-66px;width:44px;height:66px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+.pinm .lbl{position:absolute;left:0;bottom:74px;transform:translateX(-50%);white-space:nowrap;background:#004AAD;color:#fff;font:800 clamp(13px,1.4vw,16px)/1.2 Nunito,sans-serif;padding:8px 14px;border-radius:999px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.pinm .lbl small{display:block;font-weight:600;font-size:12px;color:#94DCF4}.prmap .tap svg{flex:none}
+.ring{transform-origin:center;animation:ring 2.2s ease-out 3}
+@keyframes ring{from{transform:scale(.4);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.drop{animation:drop 1.6s ease-in-out 4 alternate}@keyframes drop{to{transform:translateY(-6px)}}
+@media(max-width:860px){.loc .in{grid-template-columns:1fr}}
+</style>
+<section class="band loc" id="ubicacion" data-view="inicio">
+ <div class="in">
+  <div>
+   <p class="kick">Te esperamos</p>
+   <h2>¿Dónde estamos?</h2>
+   <p style="font-size:19px;color:var(--ink);font-weight:700">Bayamón, Puerto Rico 00956</p>
+   <p>Código de ubicación 9R6W+3FQ</p>
+   <p>Miércoles 7:30 PM · Domingos 10:00 AM</p>
+   <div class="acts">
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Iglesia%20Silo%C3%A9%20Gina%20Marrero%2C%209R6W%2B3FQ%2C%20Bayam%C3%B3n%2C%2000956%2C%20Puerto%20Rico"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg> Cómo llegar con Google Maps</a>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://waze.com/ul?q=9R6W%2B3FQ%20Bayam%C3%B3n%20Puerto%20Rico&amp;navigate=yes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2Z"/></svg> Abrir en Waze</a>
+   </div>
+  </div>
+  <a class="prmap" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Iglesia%20Silo%C3%A9%20Gina%20Marrero%2C%209R6W%2B3FQ%2C%20Bayam%C3%B3n%2C%2000956%2C%20Puerto%20Rico" aria-label="Mapa de Puerto Rico con la iglesia marcada en Bayamón. Abrir en Google Maps">
+<div class="mapw">
+    <img src="mapa-puerto-rico-2.png" alt="" width="1345" height="450">
+    <span class="pinm" style="left:54.42%;top:26.89%">
+     <i class="ring"></i><i class="dot"></i>
+     <svg class="drop" viewBox="-32 -96 64 96" aria-hidden="true"><path d="M0 -4 C-6 -22 -30 -40 -30 -64 a30 30 0 0 1 60 0 C30 -40 6 -22 0 -4Z" fill="#fff" stroke="#002E6E" stroke-width="3"/><circle cy="-64" r="12" fill="#004AAD"/></svg>
+     <b class="lbl">Iglesia Cristiana Siloé<small>Bayamón</small></b>
+    </span>
+   </div>
+   <span class="tap"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg> Toca el mapa para llegar</span>
+  </a>
+ </div>
+</section>
+
+<style>
+#admin .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.admcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:12px}
+.admc{display:flex;flex-direction:column;gap:4px;padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:box-shadow .2s}.admc:hover{box-shadow:0 10px 26px rgba(0,46,110,.12)}
+.admc b{font-size:17px}.admc .big{font:400 40px/1.1 'Archivo Black',sans-serif;color:var(--blueT)}.admc span:last-child{color:var(--mut);font-size:14px}
+#admin .back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:var(--blueT)}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden}
+.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+.tbl th{font-size:13px;color:var(--mut);font-weight:700}
+.tbl td.d{white-space:nowrap;color:var(--mut)}
+.del{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;min-height:40px;padding:0 12px;font:14px Nunito,sans-serif;cursor:pointer}
+</style>
+<section class="band" id="admin" data-view="admin" hidden>
+ <div class="in">
+  <p class="note">Solo administradores</p>
+  <h1 class="h1s" tabindex="-1">Administración</h1>
+  <div class="lock" id="admLock">
+   <form id="lockForm" class="vf" novalidate style="max-width:440px">
+    <h2 class="h3s" id="lockTitle">Escribe la contraseña</h2>
+    <p class="note" id="lockHelp">Esta área es solo para los pastores y el equipo administrativo.</p>
+    <label>Contraseña<input type="password" name="pw" required autocomplete="current-password" minlength="8"></label>
+    <label id="lockConfirm" hidden>Repite la contraseña<input type="password" name="pw2" autocomplete="new-password" minlength="8"></label>
+    <button class="btn" type="submit" id="lockBtn">Entrar</button>
+    <div class="err" role="alert" id="lockErr"></div>
+   </form>
+  </div>
+  <div id="admBody" hidden>
+  <p class="lede" id="admStatus">Cargando…</p>
+  <div id="admLists"></div>
+  <p style="margin-top:28px"><button class="del" type="button" id="lockOut">Cerrar sesión de administración</button> <button class="del" type="button" id="lockChange">Cambiar contraseña</button></p>
+  </div>
+ </div>
+</section>
+
+<style>
+.ytbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:8px 0 24px}
+.ytbar select{font:16px Nunito,sans-serif;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);max-width:100%}
+.ygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.yv{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:box-shadow .2s,transform .2s}
+.yv:hover{box-shadow:0 12px 30px rgba(0,46,110,.14);transform:translateY(-2px)}
+.yv.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.yth{position:relative;aspect-ratio:16/9;background:linear-gradient(160deg,#004AAD,#001A3D 75%) center/cover;overflow:hidden}
+.yth img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yth .fb{position:absolute;left:0;right:0;bottom:12%;height:22%;background:url("olas.png") no-repeat center/contain;opacity:.55}
+.ylogo{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));transition:transform .2s}
+.yv:hover .ylogo{transform:scale(1.08)}
+.ytx{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px}
+.ytx small{font:700 13px Nunito,sans-serif;color:var(--blueT);letter-spacing:.02em}
+.ytx b{font:700 18px/1.3 Nunito,sans-serif}
+.yv.big .ytx{justify-content:center;padding:clamp(18px,3vw,36px)}.yv.big .ytx b{font:400 clamp(24px,3vw,34px)/1.1 "Archivo Black",sans-serif;text-transform:uppercase}
+.ytx .go{margin-top:8px;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--ink)}
+.yempty{grid-column:1/-1;padding:28px;border:1px dashed var(--line);border-radius:18px;text-align:center;color:var(--mut)}
+@media(max-width:760px){.yv.big{grid-template-columns:1fr}}
+</style>
+<section class="band" id="predicas" data-view="predicas">
+ <div class="in">
+  <h1 class="h1s" tabindex="-1">Prédicas</h1>
+  <p class="lede">Las prédicas se publican en el canal de YouTube de la iglesia. Toca una para verla allá.</p>
+  <div class="ytbar"><select id="serie" aria-label="Filtrar por serie"></select><a class="btn" id="ytSub" target="_blank" rel="noopener">Ver el canal</a></div>
+  <div class="ygrid" id="ygrid"></div>
+ </div>
+</section>
+
+<style>
+.socials{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:860px}
+.sc{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:22px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);min-height:200px;transition:box-shadow .2s}
+.sc:hover{box-shadow:0 10px 30px rgba(0,46,110,.12)}
+.sc svg{width:44px;height:44px;color:var(--blueT)}.sc b{font:400 24px "Archivo Black",sans-serif}.sc span{color:var(--mut)}.sc em{margin-top:auto;font-style:normal;font-weight:700;color:var(--blueT)}
+@media(max-width:760px){.socials{grid-template-columns:1fr}.sc{min-height:0}}
+</style>
+<section class="band" id="redes" data-view="redes">
+ <div class="in">
+  <h1 class="h1s" tabindex="-1">Síguenos</h1>
+  <p class="lede">Mantente al día con anuncios, transmisiones y momentos de cada servicio.</p>
+  <div class="socials" id="socials"></div>
+ </div>
+</section>
+
+<style>
+.wa{background:var(--skyBg)}
+.wa .in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.wa h2{font-size:clamp(28px,4vw,40px);margin:0 0 6px}.wa p{margin:0;color:var(--mut)}
+.btn.green{background:#0E7A3F}
+</style>
+<section class="band wa" data-view="redes">
+ <div class="in">
+  <div><h2>Comunidad Siloé</h2><p>Únete a nuestra comunidad de WhatsApp y recibe los anuncios de la iglesia en tu celular.</p></div>
+  <a class="btn green" href="https://chat.whatsapp.com/HcLqIV6WyEP4Krfarh9EYY" target="_blank" rel="noopener">Únete a la Comunidad Siloé</a>
+ </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+blockquote{margin:0 0 24px;padding:28px;border-radius:22px;background:var(--blue);color:#fff;font:700 clamp(24px,2.6vw,30px)/1.3 "Dancing Script",cursive}
+blockquote cite{display:block;margin-top:12px;font:14px Nunito,sans-serif;font-style:normal;color:#CFE3FF}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.val{padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}.val h3{font-size:17px;margin-bottom:6px}.val p{margin:0;font-size:15px;color:var(--mut)}
+.pastors{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px}
+.pastor{display:flex;gap:14px;align-items:center;padding:14px;border:1px dashed var(--line);border-radius:16px}
+.ph{flex:none;width:64px;height:64px;border-radius:50%;background:var(--skyBg);display:grid;place-items:center;color:var(--blueT)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="nosotros" data-view="nosotros" style="background:var(--sand)">
+ <div class="in about">
+  <div>
+   <h1 class="h1s" tabindex="-1">Quiénes somos</h1>
+   <blockquote>“Ve, lávate en el estanque de Siloé (que significa Enviado).” Fue, se lavó y volvió viendo.<cite>Juan 9:7 · Reina-Valera 1909</cite></blockquote>
+   <p>Siloé es el estanque donde Jesús le devolvió la vista a un hombre ciego. Por eso llevamos su nombre: creemos que el encuentro con Jesús sigue abriendo los ojos y cambiando vidas, y que cada persona que llega es enviada de vuelta a su casa, su trabajo y su comunidad con propósito.</p>
+  </div>
+  <div>
+   <h2 style="font-size:clamp(24px,3vw,30px)">Horarios</h2>
+   <ul class="sched">
+    <li><b>DOM 10:00 AM</b><span>Servicio dominical</span></li>
+    <li><b>MIÉ 7:30 PM</b><span>Servicio de entre semana</span></li>
+   </ul>
+   <div class="acts"><a class="btn" href="#visitanos">Planifica tu visita</a><a class="btn alt" href="#ministerios">Conoce los ministerios</a></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#visitanos{background:var(--card)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.sched{list-style:none;padding:0;margin:0 0 28px}
+.sched li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.sched b{font:400 22px "Archivo Black",sans-serif;white-space:nowrap}.sched span{color:var(--mut)}
+.expect{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ex{padding:16px;border-radius:14px;background:var(--bg)}.ex b{display:block;margin-bottom:4px}.ex p{margin:0;font-size:15px;color:var(--mut)}
+.locmini{padding:18px;border-radius:18px;background:var(--bg);border:1px solid var(--line);margin-bottom:24px}
+.map{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--skyBg);margin-bottom:16px}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.addr{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+form{display:grid;gap:12px}form label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ok{display:none;padding:14px 16px;border-radius:12px;background:var(--skyBg);font-weight:600}.ok.show{display:block}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+@media(max-width:480px){.expect,.two{grid-template-columns:1fr}.sched li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band" id="visitanos" data-view="visitanos">
+ <div class="in visit">
+  <div>
+   <h1 class="h1s" tabindex="-1">Visítanos</h1>
+   <p class="lede">¿Primera vez? Te esperamos. Esto es lo que necesitas saber antes de llegar.</p>
+   <ul class="sched">
+    <li><b>DOM 10:00 AM</b><span>Servicio dominical de celebración, para toda la familia.</span></li>
+    <li><b>MIÉ 7:30 PM</b><span>Servicio de entre semana: palabra, oración y alabanza.</span></li>
+   </ul>
+   <h2 class="h3s">Qué esperar</h2>
+   <div class="expect">
+    <div class="ex"><b>Ambiente</b><p>Gente sencilla y amable que te recibe en la entrada.</p></div>
+    <div class="ex"><b>Vestimenta</b><p>Ven como te sientas cómodo; no hay código de vestir.</p></div>
+    <div class="ex"><b>Alabanza</b><p>Música en vivo al inicio del servicio.</p></div>
+    <div class="ex"><b>Niños</b><p>Pregunta en la entrada por las actividades para niños.</p></div>
+   </div>
+  </div>
+  <div>
+   <div class="locmini">
+    <p style="margin:0 0 6px"><b>Bayamón, Puerto Rico 00956</b></p>
+    <a class="btn alt" href="#ubicacion">Ver mapa y cómo llegar</a>
+   </div>
+   <h2 class="h3s">Avísanos que vienes</h2>
+   <form data-col="visitas" data-ok="¡Gracias! Te esperamos con los brazos abiertos.">
+    <div class="two"><label>Nombre<input name="n" required autocomplete="name"></label><label>Teléfono o email<input name="c" required></label></div>
+    <div class="two"><label>¿Qué servicio?<select name="s"><option>Domingo 10:00 AM</option><option>Miércoles 7:30 PM</option></select></label><label>¿Cuántos vienen?<input name="p" type="number" min="1" value="1" inputmode="numeric"></label></div>
+    <button class="btn" type="submit">Enviar</button><div class="ok" role="status"></div><div class="err" role="alert"></div>
+   </form>
+  </div>
+ </div>
+</section>
+
+<style>
+.mins{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.min{border-radius:20px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.min .art{height:110px;position:relative;background:var(--c)}
+.min .art svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:40px}
+.min .art::after{content:"";position:absolute;left:auto;right:12px;bottom:34px;width:120px;height:30px;opacity:.6;background:url("olas-blanco.png") no-repeat center/contain}
+.min .art b{position:absolute;left:18px;top:14px;color:#fff;font:700 30px/1.1 "Dancing Script",cursive;z-index:1}
+.min .art.dk b{color:#002E6E}
+.min div.t{padding:14px 18px 18px}.min p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section class="band" id="ministerios" data-view="ministerios">
+ <div class="in">
+  <h1 class="h1s" tabindex="-1">Ministerios</h1>
+  <p class="lede">Hay un lugar para servir y crecer en cada etapa de la vida.</p>
+  <div class="mins" id="mins"></div>
+ </div>
+</section>
+
+<style>
+#eventos{background:var(--card)}
+.evs{display:grid;gap:14px}
+.ev{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;padding:18px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
+.date{text-align:center;border-radius:14px;background:var(--blue);color:#fff;padding:10px 12px;min-width:76px}.date b{display:block;font:400 30px/1 "Archivo Black",sans-serif;white-space:nowrap}.date small{text-transform:uppercase;font-size:13px;font-weight:600}
+.date.tba{background:var(--skyBg);color:var(--blueT)}.date.tba b{font-size:15px;line-height:1.3}
+.ev h2{font:600 18px/1.3 Nunito,sans-serif;margin:0 0 4px;text-transform:none}.ev p{margin:0;color:var(--mut);font-size:15px}
+.ev .acts{gap:8px}.ev .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media(max-width:700px){.ev{grid-template-columns:auto minmax(0,1fr)}.ev .acts{grid-column:1/-1}}
+</style>
+<section class="band" id="eventos" data-view="eventos">
+ <div class="in">
+  <h1 class="h1s" tabindex="-1">Eventos</h1>
+  <p class="lede">Lo que viene en Siloé. Toca un evento para ver los detalles e inscribirte.</p>
+  <div class="evs" id="evs"></div>
+  
+ </div>
+</section>
+
+<style>
+.ev{cursor:pointer;text-decoration:none;color:var(--ink);transition:box-shadow .2s}.ev:hover{box-shadow:0 10px 26px rgba(0,46,110,.12)}
+.tag{display:inline-block;margin-top:6px;padding:4px 10px;border-radius:999px;background:var(--skyBg);color:var(--blueT);font-weight:700;font-size:13px}
+.evd .back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:var(--blueT);margin-bottom:8px}
+.evd .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.facts{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:10px}.facts li{display:flex;gap:12px;font-size:17px}.facts b{min-width:6.5em;color:var(--mut);font-weight:600}
+.reg{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,32px)}
+.step{border-radius:16px;padding:16px;background:var(--bg);border:1px solid var(--line);margin:4px 0}
+.step h3{margin:0 0 6px;font:800 16px Nunito,sans-serif}.step p{margin:0 0 10px;color:var(--mut);font-size:15px}
+.total{font:400 28px "Archivo Black",sans-serif;white-space:nowrap}
+.athbtn{background:#F58220!important;color:#111!important}
+.acomp{border:1px solid var(--line);border-radius:16px;padding:12px 16px 16px;margin:0;display:grid;gap:10px}.acomp legend{font-weight:700;font-size:14px;padding:0 6px}#acompList{display:grid;gap:10px}
+.closed{padding:18px;border-radius:16px;background:var(--skyBg);font-weight:600}
+@media(max-width:860px){.evd .grid2{grid-template-columns:1fr}}
+</style>
+<section class="band evd" id="evento" data-view="evento" hidden>
+ <div class="in">
+  <a class="back" href="#eventos">← Todos los eventos</a>
+  <div class="grid2">
+   <div>
+    <h1 class="h1s" tabindex="-1" id="evTitle">Evento</h1>
+    <ul class="facts" id="evFacts"></ul>
+    <p id="evDesc" class="lede"></p>
+   </div>
+   <div class="reg" id="evReg"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.give{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.ath{border-radius:24px;padding:28px;background:linear-gradient(150deg,#004AAD,#002E6E);color:#fff}
+.ath h2{font-size:26px;text-transform:none}.ath p{color:#DCEBFF}.ath .btn{background:#fff;color:#004AAD;width:100%}
+@media(max-width:760px){.give{grid-template-columns:1fr}}
+</style>
+<section class="band" id="ofrendar" data-view="ofrendar">
+ <div class="in give">
+  <div>
+   <p class="kick">Con un corazón alegre</p><h1 class="h1s" tabindex="-1">Ofrendar</h1>
+   <p class="lede">Dar es una forma de adorar. Tu ofrenda sostiene la obra de Dios en Siloé: los servicios, los ministerios y la ayuda a nuestra comunidad.</p>
+   <p>“Cada uno dé como propuso en su corazón… porque Dios ama al dador alegre.” <span class="note">2 Corintios 9:7 · Reina-Valera 1909</span></p>
+   <p class="note">También puedes ofrendar en persona durante cualquier servicio.</p>
+  </div>
+  <div class="ath">
+   <h2 class="h3a">ATH Móvil</h2>
+   <p>Rápido y seguro desde tu celular. El pago se hace en la página de ATH Móvil; este sitio no guarda ningún dato.</p>
+   <span class="olas sm" style="margin:0 0 18px;max-width:none;height:34px"></span><a class="btn" target="_blank" rel="noopener" href="https://pagos.athmovilapp.com/qrCodePayment.html?133d0fe53fe0aee5f76f045eeebc2197150d0ef22db966e31a7a8cca5a398af60baf40b4626ab7ad7b70f216aa30267b">Ofrendar con ATH Móvil</a>
+  </div>
+ </div>
+</section>
+
+<style>
+#contacto{background:var(--skyBg)}
+.cont{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+.box{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,32px)}
+.chk{display:flex!important;grid-template-columns:none;align-items:center;gap:12px!important;font-weight:400!important;min-height:44px;cursor:pointer}.chk input{width:24px;height:24px;min-height:0;flex:none}
+@media(max-width:860px){.cont{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contacto" data-view="contacto">
+ <div class="in cont">
+  <h1 class="sr h1s" tabindex="-1">Contacto y oración</h1>
+  <div class="box" id="oracion">
+   <h2 style="font-size:clamp(28px,4vw,38px)">Pide oración</h2>
+   <p class="note">Nuestro equipo de intercesión ora por cada petición.</p>
+   <form data-col="oracion" data-ok="Recibimos tu petición. Estaremos orando por ti.">
+    <label>Nombre (opcional)<input name="n" autocomplete="name"></label>
+    <label>Tu petición<textarea name="m" rows="4" required></textarea></label>
+    <label class="chk"><input type="checkbox" name="priv" checked> Mantener mi petición privada</label>
+    <button class="btn" type="submit">Enviar petición</button><div class="ok" role="status"></div><div class="err" role="alert"></div>
+   </form>
+  </div>
+  <div class="box">
+   <h2 style="font-size:clamp(28px,4vw,38px)">Contacto</h2>
+   <p class="note">Escríbenos y te responderemos pronto.</p>
+   <form data-col="contacto" data-ok="¡Mensaje recibido! Te contactaremos pronto.">
+    <div class="two"><label>Nombre<input name="n" required autocomplete="name"></label><label>Teléfono o email<input name="c" required></label></div>
+    <label>Mensaje<textarea name="m" rows="4" required></textarea></label>
+    <button class="btn" type="submit">Enviar mensaje</button><div class="ok" role="status"></div><div class="err" role="alert"></div>
+   </form>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<style>
+footer{color:#E8E8E4;background:#000}
+footer .fade{display:none}
+footer .in{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px;padding:48px max(5vw,16px) 28px}
+footer img{width:220px}footer a{color:#fff;text-decoration:none}footer a:hover{text-decoration:underline}
+footer .fh{margin:0 0 6px;font:700 14px Nunito,sans-serif;text-transform:none;color:#94DCF4}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:0}footer li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+footer .soc a{color:#fff}footer .soc a:hover{background:#1c1c1c}
+.copy{border-top:1px solid #222;padding:18px max(5vw,16px);font-size:13px;color:#9a9a96;text-align:center}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:52px;height:52px;transition:opacity .2s}
+body.typing .fab{opacity:0;pointer-events:none}
+@media(max-width:760px){main .band:last-of-type,footer .copy{padding-bottom:84px}}
+.fab{border-radius:50%;background:#0E7A3F;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+dialog{border:0;border-radius:22px;padding:28px;max-width:min(520px,92vw);background:var(--card);color:var(--ink)}dialog::backdrop{background:rgba(0,10,30,.55)}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:26px;cursor:pointer}
+@media(max-width:760px){footer .in{grid-template-columns:1fr}}
+</style>
+<footer>
+ <div class="fade" aria-hidden="true"></div>
+ <div class="in">
+  <div><img src="logo-siloe-blanco.png" alt="Iglesia Cristiana Siloé"><p style="margin-top:14px">Bayamón, Puerto Rico 00956<br>Miércoles 7:30 PM · Domingos 10:00 AM</p><div class="soc" id="socFoot"></div></div>
+  <div><h2 class="fh">Explora</h2><ul><li><a href="#inicio">Inicio</a></li><li><a href="#predicas">Prédicas</a></li><li><a href="#ministerios">Ministerios</a></li><li><a href="#eventos">Eventos</a></li><li><a href="#ofrendar">Ofrendar</a></li></ul></div>
+  <div><h2 class="fh">Conéctate</h2><ul><li><a href="#visitanos">Planifica tu visita</a></li><li><a href="#oracion">Pide oración</a></li><li><a href="https://chat.whatsapp.com/HcLqIV6WyEP4Krfarh9EYY" target="_blank" rel="noopener">Comunidad WhatsApp</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#admin" style="opacity:.6">Administración</a></li></ul></div>
+ </div>
+ <div class="copy">© <span id="yr"></span> Iglesia Cristiana Siloé · Bayamón, PR</div>
+<div role="none"><a class="fab" href="https://chat.whatsapp.com/HcLqIV6WyEP4Krfarh9EYY" target="_blank" rel="noopener" aria-label="Comunidad Siloé en WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg></a></div>
+</footer>
+
+
+<script>
+{
+const IG='https://www.instagram.com/familia.siloe/', FB='https://www.facebook.com/profile.php?id=61590783121117', YT='';
+const VIDEOS = YT || FB + '&sk=videos';
+const ico = {
+ ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+ fb:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.4-.2-2.4 0-4 1.4-4 4.1V8H8v3.3h2.6V22H14V11.3h2.6L17 8z"/></svg>',
+ yt:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8ZM9.7 15.1V8.9L15.5 12Z"/></svg>'
+};
+const socs=[['ig','Instagram',IG,'@familia.siloe','Fotos, historias y anuncios'],['fb','Facebook',FB,'Página oficial','Transmisiones y eventos'],['yt','YouTube',YT||VIDEOS,'Canal de prédicas',YT?'Suscríbete y activa la campanita':'Canal por conectar']];
+const socsOn=socs.filter(x=>x[0]!=='yt'||YT);
+const mini=socsOn.map(s=>`<a href="${s[2]}" target="_blank" rel="noopener" aria-label="${s[1]}">${ico[s[0]]}</a>`).join('');
+document.getElementById('socTop').innerHTML=mini;document.getElementById('socFoot').innerHTML=mini;
+document.getElementById('socials').innerHTML=socsOn.map(s=>`<a class="sc ${s[0]}" href="${s[2]}" target="_blank" rel="noopener">${ico[s[0]]}<b>${s[1]}</b><span>${s[3]}<br>${s[4]}</span><em>Seguir en ${s[1]} →</em></a>`).join('');
+const sub=document.getElementById('ytSub');sub.href=VIDEOS;sub.textContent=YT?'Ver el canal de YouTube':'Ver prédicas en Facebook';
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const fmt=d=>{const[y,m,dd]=d.split('-').map(Number);return `${dd} ${M[m-1]} ${y}`};
+// PRÉDICAS: solo enlaces a YouTube (no se sube video aquí). Añade una línea por prédica, la más reciente primero.
+const PREDICAS=[
+ // {serie:'Nombre de la serie', titulo:'Nombre de la prédica', url:'https://www.youtube.com/watch?v=XXXXXXXXXXX'},
+];
+const ytId=u=>{try{const x=new URL(u);if(x.hostname.includes('youtu.be'))return x.pathname.slice(1,12);if(x.searchParams.get('v'))return x.searchParams.get('v').slice(0,11);const m=x.pathname.match(/\/(live|shorts|embed)\/([\w-]{11})/);return m?m[2]:''}catch(e){return ''}};
+const YLOGO='<svg class="ylogo" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3Z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg>';
+const serieSel=document.getElementById('serie'),ygrid=document.getElementById('ygrid');
+const series=[...new Set(PREDICAS.map(x=>x.serie).filter(Boolean))];
+serieSel.innerHTML='<option value="">Todas las series</option>'+series.map(x=>`<option>${esc(x)}</option>`).join('');serieSel.hidden=series.length<2;
+function renderY(){const sv=serieSel.value,list=PREDICAS.filter(x=>!sv||x.serie===sv);
+ ygrid.innerHTML=list.length?list.map((x,i)=>{const id=ytId(x.url),href=/^https:\/\//.test(x.url)?x.url:(YT||VIDEOS);
+  return `<a class="yv${i===0&&!sv?' big':''}" href="${esc(href)}" target="_blank" rel="noopener" aria-label="Ver en YouTube: ${esc(x.titulo)}"><div class="yth"><span class="fb"></span>${id?`<img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:''}${YLOGO}</div><div class="ytx"><small>${esc(x.serie||'Prédica')}</small><b>${esc(x.titulo)}</b>${i===0&&!sv?'<span class="go">Ver en YouTube →</span>':''}</div></a>`}).join('')
+  :`<div class="yempty">Muy pronto verás aquí las prédicas del canal de YouTube.<br><a href="${esc(YT||VIDEOS)}" target="_blank" rel="noopener">Mientras tanto, míralas en ${YT?'YouTube':'Facebook'}</a></div>`;}
+serieSel.addEventListener('change',renderY);renderY();
+
+const mins=[['Alabanza','#004AAD','Adoración en vivo en cada servicio.'],['Mujeres','#2A74D6','Encuentros de mujeres durante el año.'],['Caballeros','#002E6E','Encuentros de caballeros durante el año.']];
+const wv='<svg viewBox="0 0 300 40" preserveAspectRatio="none"><path d="M0 22 C60 4 120 36 180 20 S270 6 300 18 V40 H0Z" fill="var(--card)"/></svg>';
+document.getElementById('mins').innerHTML=mins.map(m=>`<article class="min"><div class="art${m[3]?' dk':''}" style="--c:${m[1]}"><b>${m[0]}</b>${wv}</div><div class="t"><p>${m[2]}</p></div></article>`).join('');
+
+// EVENTOS: añade uno por evento. precio: número = requiere pago por ATH Móvil (por persona); 0 = gratis; null = costo por anunciar.
+// d: fecha AAAA-MM-DD ('' = por anunciar). fin: último día si dura varios días. h: hora 24h ('19:30'). El id va en el enlace: #ev-id
+const EVENTOS=[
+ {id:'enero-2027',t:'Evento de enero (prueba)',d:'2027-01-15',fin:'2027-01-17',h:'19:30',l:'Iglesia Cristiana Siloé',precio:25,desc:'Evento de prueba de tres días para revisar cómo funcionan la inscripción y el pago. Cambia el nombre, el costo y la descripción por los reales.'},
+ {id:'mujeres',t:'Encuentro de Mujeres',d:'2026-12-04',h:'',l:'Iglesia Cristiana Siloé',precio:null,desc:''},
+ {id:'caballeros',t:'Encuentro de Caballeros',d:'',h:'',l:'Iglesia Cristiana Siloé',precio:null,desc:''}
+];
+const ATH='https://pagos.athmovilapp.com/qrCodePayment.html?133d0fe53fe0aee5f76f045eeebc2197150d0ef22db966e31a7a8cca5a398af60baf40b4626ab7ad7b70f216aa30267b';
+const pr=()=>{const n=new Date(Date.now()-4*3600e3);return n};
+const today=(()=>{const n=pr();return `${n.getUTCFullYear()}-${String(n.getUTCMonth()+1).padStart(2,'0')}-${String(n.getUTCDate()).padStart(2,'0')}`})();
+const gcal=e=>{if(e.fin&&e.fin!==e.d){const n=new Date(e.fin+'T12:00:00');n.setDate(n.getDate()+1);const f=x=>x.toISOString().slice(0,10).replace(/-/g,'');return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.t)}&dates=${e.d.replace(/-/g,'')}/${f(n)}&location=${encodeURIComponent(e.l||'Iglesia Cristiana Siloé, Bayamón, PR')}`}const d=e.d.replace(/-/g,'');const[h,mi]=(e.h||'19:30').split(':').map(Number);const st=`${d}T${String(h+4).padStart(2,'0')}${String(mi).padStart(2,'0')}00Z`,en=`${d}T${String(h+6).padStart(2,'0')}${String(mi).padStart(2,'0')}00Z`;return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.t)}&dates=${st}/${en}&location=${encodeURIComponent(e.l||'Iglesia Cristiana Siloé, Bayamón, PR')}`};
+const h12=h=>{let[a,b]=h.split(':').map(Number);return `${a%12||12}:${String(b).padStart(2,'0')} ${a<12?'AM':'PM'}`};
+const endD=e=>e.fin||e.d;
+const fmtR=e=>{if(!e.fin||e.fin===e.d)return fmt(e.d);const[a,b,c]=e.d.split('-').map(Number),[x,y,z]=e.fin.split('-').map(Number);return b===y&&a===x?`${c} al ${z} ${M[b-1]} ${a}`:`${fmt(e.d)} al ${fmt(e.fin)}`};
+const money=n=>'$'+(Number.isInteger(n)?n:n.toFixed(2));
+const priceTag=e=>e.precio==null?'Costo por anunciar':e.precio===0?'Gratis':money(e.precio)+' por persona';
+const upEv=EVENTOS.filter(e=>!e.d||endD(e)>=today);
+document.getElementById('evs').innerHTML=upEv.map(e=>{const[y,m,d]=e.d?e.d.split('-').map(Number):[];return `<a class="ev" href="#ev-${esc(e.id)}">${e.d?`<div class="date"><b>${d}${e.fin&&e.fin!==e.d?'–'+Number(e.fin.split('-')[2]):''}</b><small>${M[m-1]}</small></div>`:'<div class="date tba"><b>Pronto</b></div>'}<div><h2 class="h3e">${esc(e.t)}</h2><p>${e.d?fmtR(e)+(e.h?' · '+h12(e.h):''):'Fecha por anunciar'}${e.l?' · '+esc(e.l):''}</p><span class="tag">${priceTag(e)}</span></div><div class="acts"><span class="btn">Ver evento</span></div></a>`}).join('')||'<div class="empty">No hay eventos próximos por ahora. Síguenos en Instagram para enterarte primero.</div>';
+function renderEvent(id){const e=EVENTOS.find(x=>x.id===id),reg=document.getElementById('evReg');
+ if(!e){document.getElementById('evTitle').textContent='Evento no encontrado';document.getElementById('evFacts').innerHTML='';document.getElementById('evDesc').textContent='';reg.innerHTML='<p class="closed">Este evento ya no está disponible.</p>';return}
+ document.getElementById('evTitle').textContent=e.t;document.title=e.t+' · Iglesia Cristiana Siloé';
+ document.getElementById('evFacts').innerHTML=`<li><b>Fecha</b><span>${e.d?fmtR(e):'Por anunciar'}</span></li>${e.h?`<li><b>Hora</b><span>${h12(e.h)}</span></li>`:''}<li><b>Lugar</b><span>${esc(e.l||'Por anunciar')}</span></li><li><b>Costo</b><span>${priceTag(e)}</span></li>`;
+ document.getElementById('evDesc').textContent=e.desc||'';
+ if(e.d&&endD(e)<today){reg.innerHTML='<p class="closed">Este evento ya pasó. ¡Gracias a todos los que participaron!</p>';return}
+ if(!e.d||e.precio==null){reg.innerHTML='<h2 class="h3s">Inscripción</h2><p class="closed">La inscripción abrirá cuando se anuncien la fecha y el costo. Síguenos en Instagram para enterarte.</p>';return}
+ if(NOCONN){reg.innerHTML='<h2 class="h3s">Inscripción</h2><p class="closed">Las inscripciones en línea abrirán pronto. Mientras tanto, escríbenos por WhatsApp para separar tu espacio.</p><div class="acts" style="margin-top:12px"><a class="btn green" href="https://chat.whatsapp.com/HcLqIV6WyEP4Krfarh9EYY" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>';return}
+ const paid=e.precio>0;
+ reg.innerHTML=`<h2 class="h3s">Inscríbete</h2><form id="regForm" novalidate>
+  <label>Nombre completo<input name="n" required autocomplete="name" maxlength="120"></label>
+  <div class="two"><label>Teléfono<input name="t" type="tel" required autocomplete="tel" maxlength="40"></label><label>Email<input name="e" type="email" required autocomplete="email" maxlength="160"></label></div>
+  <label>¿Cuántas personas en total? (contándote a ti)<input name="p" type="number" min="1" max="10" value="1" required inputmode="numeric"></label>
+  <fieldset class="acomp" id="acomp" hidden><legend>Nombres de tus acompañantes</legend><div id="acompList"></div></fieldset>
+  ${paid?`<div class="step"><h3>Paso 1 · Paga con ATH Móvil</h3><p>Total a pagar: <span class="total" id="regTotal">${money(e.precio)}</span></p><p>En el mensaje del pago escribe: <b>${esc(e.t)}</b> y tu nombre.</p><a class="btn athbtn" href="${ATH}" target="_blank" rel="noopener">Pagar con ATH Móvil</a></div>
+  <div class="step"><h3>Paso 2 · Confirma tu pago</h3><p>Copia el número de referencia que te da ATH Móvil al terminar el pago.</p><label>Número de referencia de ATH Móvil<input name="ref" required maxlength="60" autocomplete="off"></label><label class="chk"><input type="checkbox" name="ok" required><span>Confirmo que pagué <b id="regTotal2">${money(e.precio)}</b></span></label></div>`:''}
+  <button class="btn" type="submit">${paid?'Completar inscripción':'Inscribirme'}</button><div class="ok" role="status"></div><div class="err" role="alert"></div></form>
+  <p class="note" style="margin-top:12px">${paid?'La iglesia verifica cada pago con ATH Móvil antes de confirmar tu espacio.':'La inscripción es gratis.'}</p>
+  <div class="acts" style="margin-top:8px"><a class="btn alt" href="${gcal(e)}" target="_blank" rel="noopener">Añadir al calendario</a></div>`;
+ const f=document.getElementById('regForm');
+ const ac=document.getElementById('acomp'),acl=document.getElementById('acompList');
+ const upd=()=>{const q=Math.max(1,Math.min(10,parseInt(f.p.value)||1));
+  const keep=[...acl.querySelectorAll('input')].map(i=>i.value);
+  ac.hidden=q<2;acl.innerHTML=Array.from({length:q-1},(_,i)=>`<label>Acompañante ${i+1}<input name="a${i}" required maxlength="120" autocomplete="off"></label>`).join('');
+  [...acl.querySelectorAll('input')].forEach((inp,i)=>{if(keep[i])inp.value=keep[i]});
+  if(paid){const tt=money(e.precio*q);document.getElementById('regTotal').textContent=tt;document.getElementById('regTotal2').textContent=tt}};
+ f.p.addEventListener('input',upd);
+ f.addEventListener('submit',async ev=>{ev.preventDefault();const ok=f.querySelector('.ok'),er=f.querySelector('.err'),btn=f.querySelector('button[type=submit]'),lbl=btn.textContent;ok.classList.remove('show');er.classList.remove('show');
+  if(!f.checkValidity()){f.reportValidity();return}
+  const q=Math.max(1,Math.min(10,parseInt(f.p.value)||1));
+  const row={rid:Date.now().toString(36)+Math.random().toString(36).slice(2,7),ev:e.id,evt:e.t,n:f.n.value.trim(),t:f.t.value.trim(),e:f.e.value.trim(),p:q,acomp:[...acl.querySelectorAll('input')].map(i=>i.value.trim()).filter(Boolean),total:paid?e.precio*q:0,ref:paid?f.ref.value.trim():'',at:new Date().toISOString()};
+  btn.disabled=true;btn.textContent='Enviando…';
+  try{const db=await getDb();if(!db)throw 0;const u=userP?await userP:null;const uid=u?await u.id():null;if(!uid)throw 0;
+   const r=db.doc('inscripciones/'+uid);const sn=await r.get();const items=sn.exists&&Array.isArray(sn.data().items)?[...sn.data().items]:[];items.push(row);await r.set({items:items.slice(-50)});
+   ok.textContent=`¡Listo, ${row.n.split(' ')[0]}! Quedaste inscrito en ${e.t}.`+(paid?' La iglesia verificará tu pago y te confirmará.':'');ok.classList.add('show');f.reset();upd();
+  }catch(err){er.textContent=NOCONN?'Las inscripciones todavía no están conectadas. No hagas el pago todavía; escríbenos por WhatsApp para separar tu espacio.':'No pudimos completar tu inscripción ahora. Tus datos siguen aquí: inténtalo de nuevo en un momento.'+(paid?' Si ya pagaste, guarda tu número de referencia.':'');er.classList.add('show')}
+  btn.disabled=false;btn.textContent=lbl;});}
+
+const live=document.getElementById('live');
+function status(){const n=pr(),dw=n.getUTCDay(),mins=n.getUTCHours()*60+n.getUTCMinutes();
+ const svc=[[3,19*60+30,'miércoles','7:30 PM'],[0,600,'domingo','10:00 AM']];
+ for(const s of svc){if(dw===s[0]&&mins>=s[1]&&mins<s[1]+120){live.className='live on';live.querySelector('span').innerHTML=`EN VIVO AHORA · <a href="${FB}" target="_blank" rel="noopener" style="color:#fff">Ver transmisión</a>`;return}}
+ let best=null;for(const s of svc){let dd=(s[0]-dw+7)%7;if(dd===0&&mins>=s[1])dd=7;const t=dd*1440+s[1]-mins;if(!best||t<best.t)best={t,s,dd}}
+ const when=best.dd===0?'hoy':best.dd===1?'mañana':'el '+best.s[2];
+ live.className='live';live.querySelector('span').textContent=`Próximo servicio: ${when}, ${best.s[3]}`;}
+status();setInterval(status,60000);
+
+document.querySelectorAll('form[data-col]').forEach(fm=>fm.addEventListener('submit',async e=>{e.preventDefault();
+ const ok=fm.querySelector('.ok'),er=fm.querySelector('.err'),btn=fm.querySelector('button[type=submit]'),lbl=btn.textContent;ok.classList.remove('show');er.classList.remove('show');
+ if(!fm.checkValidity()){fm.reportValidity();return}
+ const row={at:new Date().toISOString()};new FormData(fm).forEach((v,k)=>row[k]=typeof v==='string'?v.trim():v);if(fm.querySelector('[name=priv]'))row.priv=fm.querySelector('[name=priv]').checked;
+ btn.disabled=true;btn.textContent='Enviando…';
+ try{const db=await getDb();if(!db)throw 0;const u=userP?await userP:null;const id=u?await u.id():null;if(!id)throw 0;
+  const ref=db.doc(fm.dataset.col+'/'+id);const snap=await ref.get();const items=snap.exists&&Array.isArray(snap.data().items)?[...snap.data().items]:[];
+  items.push(row);await ref.set({items:items.slice(-50)});
+  ok.textContent=fm.dataset.ok;ok.classList.add('show');fm.reset();
+ }catch(err){er.textContent=NOCONN?NOMSG:'No pudimos enviar esto ahora. Tu mensaje sigue aquí: inténtalo de nuevo en un momento o escríbenos por WhatsApp.';er.classList.add('show')}
+ btn.disabled=false;btn.textContent=lbl;}));
+document.addEventListener('focusin',e=>document.body.classList.toggle('typing',!!e.target.closest('input,textarea,select')));
+document.addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement||!document.activeElement.closest('input,textarea,select'))document.body.classList.remove('typing')},0));
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);try{d.showModal()}catch(e){d.setAttribute('open','')}}));
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
+const nav=document.getElementById('nav'),mb=document.getElementById('menuBtn'),top=document.querySelector('.top');
+let view='inicio';
+const sol=()=>top.classList.toggle('solid',view!=='inicio'||scrollY>40);addEventListener('scroll',sol,{passive:true});
+const VIEWS=['inicio','predicas','redes','nosotros','visitanos','ministerios','eventos','ofrendar','contacto','admin'],ALIAS={oracion:'contacto',ubicacion:'inicio'};
+const TITLES={inicio:'',predicas:'Prédicas',redes:'Síguenos',nosotros:'Quiénes somos',visitanos:'Planifica tu visita',ministerios:'Ministerios',eventos:'Eventos',ofrendar:'Ofrendar',contacto:'Contacto y oración',admin:'Administración'};let firstRoute=true;
+function route(){const h=decodeURIComponent(location.hash.slice(1));const isEv=/^ev-[\w-]+$/.test(h),isAdm=/^admin(-[\w-]+)?$/.test(h);const v=isEv?'evento':isAdm?'admin':VIEWS.includes(h)?h:(ALIAS[h]||'inicio');view=v;if(isEv)renderEvent(h.slice(3));
+ document.querySelectorAll('[data-view]').forEach(el=>el.hidden=el.dataset.view!==v);
+ document.body.classList.toggle('sub',v!=='inicio');
+ nav.querySelectorAll('a:not(.btn)').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v)&&a.setAttribute('aria-current','page'));
+ nav.classList.remove('open');top.classList.remove('open-m');mb.setAttribute('aria-expanded','false');
+ if(!isEv&&!isAdm)document.title=(TITLES[v]?TITLES[v]+' · ':'')+'Iglesia Cristiana Siloé';
+ if(ALIAS[h]){const el=document.getElementById(h);requestAnimationFrame(()=>{if(!el)return;el.scrollIntoView();if(!firstRoute){const f=el.querySelector('h1,h2');if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true})}}})}
+ else{scrollTo(0,0);if(!firstRoute){const h1=document.querySelector(`[data-view="${v}"] h1`);if(h1){h1.setAttribute('tabindex','-1');h1.focus({preventScroll:true})}}}
+ firstRoute=false;
+ sol();if(v==='admin'){showAdm(h.replace(/^admin-?/,''));gateAdmin()}
+ const secs=[...document.querySelectorAll('main [data-view]')].filter(el=>!el.hidden),last=secs[secs.length-1];if(last){const bg=getComputedStyle(last).backgroundColor;document.querySelector('footer').style.setProperty('--from',bg&&bg!=='rgba(0, 0, 0, 0)'?bg:'var(--bg)')}}
+addEventListener('hashchange',route);
+let dbP=null,userP=null;try{if(window.claude&&claude.use){dbP=claude.use('db');userP=claude.use('user')}}catch(e){}
+const NOCONN=!dbP;const NOMSG='Este formulario todavía no está conectado. Mientras tanto, escríbenos por WhatsApp o en Instagram @familia.siloe.';
+const getDb=async()=>{if(!dbP)return null;try{return await Promise.race([dbP,new Promise(r=>setTimeout(()=>r(null),10000))])}catch(e){return null}};
+const vf=document.getElementById('visForm'),vOk=document.getElementById('visOk'),vErr=document.getElementById('visErr'),vBtn=document.getElementById('visBtn');
+vf.addEventListener('submit',async e=>{e.preventDefault();vOk.classList.remove('show');vErr.classList.remove('show');
+ if(!vf.checkValidity()){vf.reportValidity();return}
+ const f=new FormData(vf),row={n:f.get('n').trim(),e:f.get('e').trim(),t:f.get('t').trim(),o:f.get('o').trim(),at:new Date().toISOString()};
+ vBtn.disabled=true;vBtn.textContent='Enviando…';
+ try{const db=await getDb();if(!db)throw new Error('sin db');
+  const u=userP?await userP:null;const id=u?await u.id():null;if(!id)throw new Error('sin usuario');
+  await db.doc('visitantes/'+id).set(row);
+  vOk.textContent='¡Gracias, '+row.n.split(' ')[0]+'! Recibimos tus datos y pronto nos comunicaremos contigo.';vOk.classList.add('show');vf.reset();
+ }catch(err){vErr.textContent=NOCONN?NOMSG:'No pudimos enviar tus datos en este momento. Inténtalo de nuevo más tarde o escríbenos por WhatsApp.';vErr.classList.add('show')}
+ vBtn.disabled=false;vBtn.textContent='Enviar mis datos';});
+let admOn=false;const admData={};
+const admS=document.getElementById('admStatus'),admL=document.getElementById('admLists');
+const fdt=iso=>{const d=new Date(iso);return isNaN(d)?'':d.toLocaleString('es-PR',{day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'})};
+const ADM=[
+ {col:'visitantes',slug:'datos',t:'Déjanos tus datos (Inicio)',cols:[['n','Nombre'],['e','Email'],['t','Teléfono'],['o','De dónde viene']],flat:false},
+ {col:'visitas',slug:'visitas',t:'Avísanos que vienes',cols:[['n','Nombre'],['c','Teléfono o email'],['s','Servicio'],['p','Personas']],flat:true},
+ {col:'oracion',slug:'oracion',t:'Peticiones de oración',cols:[['n','Nombre'],['m','Petición'],['priv','Privada']],flat:true},
+ {col:'contacto',slug:'contacto',t:'Mensajes de contacto',cols:[['n','Nombre'],['c','Teléfono o email'],['m','Mensaje']],flat:true}];
+const REGCOLS=[['n','Nombre'],['rol','Inscripción'],['t','Teléfono'],['e','Email'],['monto','Monto'],['ref','Referencia ATH']];
+// Cada persona en su propia fila: quien se inscribe y cada acompañante.
+// El pago es un solo trámite por grupo, pero el monto se reparte por persona.
+const people=rows=>rows.flatMap(r=>{const k=1+(r.acomp||[]).length,each=r.total?Math.round(r.total/k*100)/100:0;return [{...r,rol:k>1?'Inscribió el grupo':'Individual',main:true,monto:each,k},...(r.acomp||[]).map(a=>({rid:r.rid,at:r.at,n:a,rol:'Acompañante de '+r.n,t:r.t,e:r.e,total:r.total,monto:each,ref:r.ref,main:false,k}))]});
+admL.innerHTML=`<div class="admp" data-p=""><div class="admcards" id="admCards"></div></div>`+ADM.map(a=>`<div class="admp" data-p="${a.slug}" hidden><a class="back" href="#admin">← Administración</a><h2 style="font-size:clamp(26px,3.4vw,36px)">${a.t}</h2><div class="bar"><p class="note" id="st-${a.col}" style="margin:0">Cargando…</p><button class="btn" type="button" data-copy="${a.col}">Copiar lista</button></div><div class="scroll"><table class="tbl stack"><thead><tr><th>Fecha</th>${a.cols.map(c=>`<th>${c[1]}</th>`).join('')}</tr></thead><tbody id="rows-${a.col}"></tbody></table></div></div>`).join('');
+const cell=(k,v)=>k==='priv'?(v?'Sí':'No'):esc(v==null?'':v);
+const regBox=document.createElement('div');regBox.className='admp';regBox.dataset.p='eventos';regBox.hidden=true;admL.append(regBox);let regRows=[],pagos={},admSub='';const admCount={};
+function renderRegs(){const by={};regRows.forEach(r=>(by[r.ev]=by[r.ev]||[]).push(r));admCount.eventos=regRows.reduce((a,r)=>a+1+(r.acomp||[]).length,0);renderCards();
+ const one=admSub.startsWith('ev-')?admSub.slice(3):'';
+ const allEv=EVENTOS.map(e=>({id:e.id,t:e.t})).concat(Object.keys(by).filter(k=>!EVENTOS.find(e=>e.id===k)).map(k=>({id:k,t:by[k][0].evt||k})));
+ if(!one){regBox.innerHTML='<a class="back" href="#admin">← Administración</a><h2 style="font-size:clamp(26px,3.4vw,36px)">Inscripciones a eventos</h2><p class="note">Toca un evento para ver su lista.</p><div class="admcards">'+allEv.map(e=>{const rows=by[e.id]||[],n=rows.reduce((a,r)=>a+1+(r.acomp||[]).length,0),pend=rows.filter(r=>r.total>0&&!pagos[r.rid]).length;return `<a class="admc" href="#admin-ev-${esc(e.id)}"><b>${esc(e.t)}</b><span class="big">${n}</span><span>${n===1?'persona inscrita':'personas inscritas'}${pend?` · ${pend} ${pend===1?'pago':'pagos'} por verificar`:''}</span></a>`}).join('')+'</div>';return}
+ const evs=allEv.filter(e=>e.id===one);
+ regBox.innerHTML='<a class="back" href="#admin-eventos">← Inscripciones a eventos</a>'+(evs.length?evs.map(e=>{const rows=by[e.id]||[],tot=rows.reduce((a,r)=>a+1+(r.acomp||[]).length,0),conf=rows.filter(r=>pagos[r.rid]).length;
+  const ppl=people(rows);return `<h2 style="font-size:clamp(26px,3.4vw,36px)">${esc(e.t)}</h2><div class="bar"><p class="note" style="margin:0">${rows.length} ${rows.length===1?'inscripción':'inscripciones'} · ${tot} ${tot===1?'persona':'personas'}${rows.some(r=>r.total>0)?` · ${conf} de ${rows.filter(r=>r.total>0).length} pagos confirmados · ${money(rows.filter(r=>pagos[r.rid]).reduce((a,r)=>a+(r.total||0),0))} recibido de ${money(rows.reduce((a,r)=>a+(r.total||0),0))}`:''}</p><button class="btn" type="button" data-copyev="${esc(e.id)}">Copiar lista</button></div><div class="scroll"><table class="tbl stack"><thead><tr><th>Fecha</th>${REGCOLS.map(c=>`<th>${c[1]}</th>`).join('')}<th>Pago</th></tr></thead><tbody>${ppl.map(r=>`<tr${r.main?'':' style="background:var(--bg)"'}><td class="d">${esc(fdt(r.at))}</td>${REGCOLS.map(c=>`<td>${c[0]==='monto'?(r.total?esc(money(r.monto))+(r.main&&r.k>1?`<br><span class="note">Pago único de ${esc(money(r.total))} por ${r.k} personas</span>`:''):'Gratis'):esc(r[c[0]]==null?'':r[c[0]])}</td>`).join('')}<td>${r.total>0?(pagos[r.rid]?'<b style="color:#0E7A3F">Confirmado</b>':(r.main?`<button class="del" type="button" data-pay="${esc(r.rid)}">Confirmar pago</button>`:'Por verificar')):'—'}</td></tr>`).join('')}</tbody></table></div>`}).join(''):'<p class="note">Este evento no existe.</p>');}
+regBox.addEventListener('click',async e=>{const pb=e.target.closest('[data-pay]');if(pb){pb.disabled=true;try{const db=await getDb();await db.doc('pagos/'+pb.dataset.pay).set({ok:true,at:new Date().toISOString()})}catch(err){pb.disabled=false;pb.textContent='No se pudo'}return}
+ const cb=e.target.closest('[data-copyev]');if(!cb)return;const rows=regRows.filter(r=>r.ev===cb.dataset.copyev);const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
+ const csv=[['Fecha',...REGCOLS.map(c=>c[1]),'Pago'].join(','),...people(rows).map(r=>[fdt(r.at),...REGCOLS.map(c=>c[0]==='monto'?(r.total?r.monto:0):r[c[0]]),r.total>0?(pagos[r.rid]?'Confirmado':'Por verificar'):'Gratis'].map(q).join(','))].join('\n');
+ try{await navigator.clipboard.writeText(csv);cb.textContent='Lista copiada'}catch(err){cb.textContent='No se pudo copiar'}setTimeout(()=>cb.textContent='Copiar lista',2000)});
+const CARDS=[['eventos','Inscripciones a eventos','personas inscritas'],...ADM.map(a=>[a.slug,a.t,'registros'])];
+function renderCards(){const c=document.getElementById('admCards');if(!c)return;c.innerHTML=CARDS.map(([k,t,u])=>`<a class="admc" href="#admin-${k}"><b>${esc(t)}</b><span class="big">${admCount[k]==null?'…':admCount[k]}</span><span>${u}</span></a>`).join('')}
+function showAdm(sub){admSub=sub||'';const page=admSub.startsWith('ev-')?'eventos':admSub;
+ admL.querySelectorAll('.admp').forEach(el=>el.hidden=el.dataset.p!==page);
+ document.querySelector('#admin .h1s').textContent=page?'Administración':'Administración';
+ const names={eventos:'Inscripciones a eventos',datos:'Déjanos tus datos',visitas:'Avísanos que vienes',oracion:'Peticiones de oración',contacto:'Mensajes de contacto'};
+ document.title=(names[page]?names[page]+' · ':'')+'Administración · Iglesia Cristiana Siloé';
+ if(page==='eventos')renderRegs();renderCards();}
+let unlocked=false;try{unlocked=sessionStorage.getItem('siloe-admin')==='1'}catch(e){}
+const lockF=document.getElementById('lockForm'),lockErr=document.getElementById('lockErr'),lockBtn=document.getElementById('lockBtn'),lockC=document.getElementById('lockConfirm');
+let lockMode='enter',fails=0,waitUntil=0,cfg=null;
+const sha=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+function setLock(mode){lockMode=mode;lockC.hidden=mode==='enter';lockF.pw2.required=mode!=='enter';lockF.pw.autocomplete=mode==='enter'?'current-password':'new-password';
+ document.getElementById('lockTitle').textContent=mode==='enter'?'Escribe la contraseña':mode==='create'?'Crea la contraseña de administración':'Escribe la nueva contraseña';
+ document.getElementById('lockHelp').textContent=mode==='enter'?'Esta área es solo para los pastores y el equipo administrativo.':'Mínimo 8 caracteres. Compártela solo con los pastores y el equipo administrativo.';
+ lockBtn.textContent=mode==='enter'?'Entrar':'Guardar contraseña';}
+async function gateAdmin(){const body=document.getElementById('admBody'),lock=document.getElementById('admLock');
+ if(unlocked){lock.hidden=true;body.hidden=false;startAdmin();return}
+ lock.hidden=false;body.hidden=true;lockErr.classList.remove('show');
+ const db=await getDb();if(!db){setLock('enter');lockErr.textContent='Esta área solo está disponible para los administradores, con su cuenta.';lockErr.classList.add('show');return}
+ try{const sn=await db.doc('config/admin').get();cfg=sn.exists?sn.data():null}catch(e){cfg=null}
+ setLock(cfg&&cfg.h?'enter':'create');setTimeout(()=>lockF.pw.focus(),50);}
+lockF.addEventListener('submit',async e=>{e.preventDefault();lockErr.classList.remove('show');
+ const show=m=>{lockErr.textContent=m;lockErr.classList.add('show')};
+ if(Date.now()<waitUntil){show('Demasiados intentos. Espera unos segundos e inténtalo otra vez.');return}
+ const pw=lockF.pw.value;if(pw.length<8){show('La contraseña debe tener al menos 8 caracteres.');return}
+ const db=await getDb();if(!db){show('No se pudo conectar. Inténtalo otra vez.');return}
+ if(lockMode==='enter'){
+  if(cfg&&cfg.h&&await sha(cfg.s+pw)===cfg.h){unlocked=true;try{sessionStorage.setItem('siloe-admin','1')}catch(e){}lockF.reset();fails=0;gateAdmin()}
+  else{fails++;if(fails>=5){waitUntil=Date.now()+30000;fails=0}show('Contraseña incorrecta.');lockF.pw.select()}
+  return}
+ if(pw!==lockF.pw2.value){show('Las dos contraseñas no son iguales.');return}
+ const salt=crypto.getRandomValues(new Uint32Array(4)).join('-');
+ try{await db.doc('config/admin').set({s:salt,h:await sha(salt+pw),at:new Date().toISOString()});cfg={s:salt,h:await sha(salt+pw)};unlocked=true;try{sessionStorage.setItem('siloe-admin','1')}catch(e){}lockF.reset();gateAdmin()}
+ catch(err){show('Solo el dueño o un editor de la página puede crear o cambiar la contraseña.')}});
+document.getElementById('lockOut').addEventListener('click',()=>{unlocked=false;try{sessionStorage.removeItem('siloe-admin')}catch(e){}location.hash='inicio'});
+document.getElementById('lockChange').addEventListener('click',()=>{document.getElementById('admLock').hidden=false;document.getElementById('admBody').hidden=true;setLock('change');lockF.pw.focus()});
+async function startAdmin(){if(admOn)return;admOn=true;
+ const db=await getDb();if(!db){admS.textContent='Estas listas solo las pueden ver los administradores, con su cuenta.';admOn=false;return}
+ admS.textContent='Aquí llega todo lo que la gente envía desde la página. Solo los administradores pueden verlo.';
+ renderRegs();
+ try{db.collection('inscripciones').onSnapshot(snap=>{regRows=[];snap.docs.forEach(d=>(d.data().items||[]).forEach(i=>regRows.push(i)));regRows.sort((a,b)=>String(b.at).localeCompare(String(a.at)));renderRegs()},()=>{regBox.innerHTML='<p class="note">Solo los administradores pueden ver las inscripciones.</p>'});
+  db.collection('pagos').onSnapshot(snap=>{pagos={};snap.docs.forEach(d=>pagos[d.id]=true);renderRegs()},()=>{})}catch(err){}
+ ADM.forEach(a=>{const st=document.getElementById('st-'+a.col),tb=document.getElementById('rows-'+a.col);
+  const t=setTimeout(()=>{st.textContent='Está tardando en cargar. Revisa tu conexión.'},10000);
+  try{db.collection(a.col).onSnapshot(snap=>{clearTimeout(t);
+    let rows=[];snap.docs.forEach(d=>{const x=d.data();if(a.flat)(x.items||[]).forEach(i=>rows.push(i));else rows.push(x)});
+    rows.sort((p,q)=>String(q.at).localeCompare(String(p.at)));admData[a.col]=rows;
+    st.textContent=rows.length?rows.length+(rows.length===1?' registro':' registros'):'Todavía no hay registros.';admCount[a.slug]=rows.length;renderCards();
+    tb.innerHTML=rows.map(r=>`<tr><td class="d">${esc(fdt(r.at))}</td>${a.cols.map(c=>`<td>${cell(c[0],r[c[0]])}</td>`).join('')}</tr>`).join('');
+   },err=>{clearTimeout(t);st.textContent='Solo los administradores pueden ver esta lista.';tb.innerHTML=''})}catch(err){clearTimeout(t);st.textContent='Solo los administradores pueden ver esta lista.'}});}
+admL.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const a=ADM.find(x=>x.col===b.dataset.copy),rows=admData[a.col]||[];
+ const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
+ const csv=[['Fecha',...a.cols.map(c=>c[1])].join(','),...rows.map(r=>[fdt(r.at),...a.cols.map(c=>c[0]==='priv'?(r.priv?'Sí':'No'):r[c[0]])].map(q).join(','))].join('\n');
+ try{await navigator.clipboard.writeText(csv);b.textContent='Lista copiada'}catch(err){b.textContent='No se pudo copiar'}setTimeout(()=>b.textContent='Copiar lista',2000)});
+const closeNav=(back)=>{nav.classList.remove('open');top.classList.remove('open-m');mb.setAttribute('aria-expanded','false');if(back)mb.focus()};
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');top.classList.toggle('open-m',o);mb.setAttribute('aria-expanded',o);if(o)nav.querySelector('a').focus()});
+document.addEventListener('keydown',e=>{if(!nav.classList.contains('open'))return;
+ if(e.key==='Escape'){e.preventDefault();closeNav(true);return}
+ if(e.key==='Tab'){const items=[mb,...nav.querySelectorAll('a')],i=items.indexOf(document.activeElement);
+  if(e.shiftKey&&i<=0){e.preventDefault();items[items.length-1].focus()}else if(!e.shiftKey&&i===items.length-1){e.preventDefault();items[0].focus()}}});
+document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!e.target.closest('.top')){nav.classList.remove('open');top.classList.remove('open-m');mb.setAttribute('aria-expanded','false')}});
+route();
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');top.classList.remove('open-m');mb.setAttribute('aria-expanded','false')}});
+document.getElementById('yr').textContent=pr().getUTCFullYear();
+}
+</script>
+</body>
+</html>
